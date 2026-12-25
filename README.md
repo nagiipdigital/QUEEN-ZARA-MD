@@ -16,8 +16,7 @@
   <a href="https://github.com/nagiipdigital/QUEEN-ZARA-MD"><img src="https://img.shields.io/github/stars/nagiipdigital/QUEEN-ZARA-MD?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=FF00A6" alt="Stars" /></a>
   <a href="https://github.com/nagiipdigital/QUEEN-ZARA-MD/network/members"><img src="https://img.shields.io/github/forks/nagiipdigital/QUEEN-ZARA-MD?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117&color=6f42c1" alt="Forks" /></a>
   <a href="https://github.com/nagiipdigital/QUEEN-ZARA-MD/commits"><img src="https://img.shields.io/github/last-commit/nagiipdigital/QUEEN-ZARA-MD?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=00d4aa" alt="Last Commit" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/nagiipdigital/QUEEN-ZARA-MD?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=0d1117&color=3b82f6" alt="License" /></a>
-</p>
+  <a href="https://github.com/nagiipdigital/QUEEN-ZARA-MD/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-3b82f6?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=0d1117" alt="License: MIT" /></a>
 
 <p>
   <img src="https://img.shields.io/badge/Node.js-20%2B-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
